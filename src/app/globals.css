@@ -1,0 +1,40 @@
+/* Tailwind v4 uses a single CSS import instead of the three
+   @tailwind directives from v3. This one line pulls in the
+   entire framework (base, components, utilities). */
+@import "tailwindcss";
+
+/* ── DESIGN TOKENS ──────────────────────────────────────────
+   Minimal direction: one accent colour (deep teal), a warm
+   paper background instead of pure white, generous whitespace
+   handled in components, and no borders/shadows anywhere —
+   separation between elements comes from spacing and subtle
+   background-tint changes only. */
+:root {
+  --paper: #faf8f4;      /* warm off-white background, not stark #fff */
+  --ink: #21231f;         /* near-black text, slightly warm */
+  --ink-soft: #8a8a82;    /* muted text for secondary info */
+  --accent: #1e6e62;      /* deep teal — the single accent colour */
+  --accent-soft: #e4efec; /* pale teal tint for hover/active backgrounds */
+  --line: #ece8e0;        /* very light hairline for rare separators */
+}
+
+body {
+  background-color: var(--paper);
+  color: var(--ink);
+  /* Body face: system sans-serif stack keeps load fast and
+     reads cleanly at small sizes for task text. */
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+/* Display face for the page title only — a serif gives the
+   "task manager" a bit of editorial calm instead of the default
+   sans-everywhere look most generated UIs have. */
+.font-display {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Utility face for numbers in the stats bar — monospace makes
+   digits line up and feel like data rather than prose. */
+.font-mono-stat {
+  font-family: ui-monospace, "SFMono-Regular", Menlo, Consolas, monospace;
+}

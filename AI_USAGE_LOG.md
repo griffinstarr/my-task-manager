@@ -1,0 +1,5 @@
+# AI Usage Log
+
+- **Asked:** Help scaffolding a Next.js task manager with the seven required features (add, toggle, delete, filter, stats, clear completed, localStorage persistence), plus a custom Tailwind design instead of the workshop's default look.
+- **Produced:** A full component breakdown (TaskBoard, AddTaskForm, FilterBar, TaskList, TaskCard, TaskStats) with state lifted up into TaskBoard, plus a "minimal" design direction using a warm background, one teal accent color, and a sidebar filter layout.
+- **Changed/Learned:** I rewrote most of the comments in my own words so I could actually explain them, and I had to fix a deprecation warning in `jsconfig.json` (removed the `baseUrl` option since `paths` resolves relative to the config file automatically now). Going through that error taught me that AI-generated config can go stale with newer tool versions, so I can't just assume it's correct without checking the Problems tab.
